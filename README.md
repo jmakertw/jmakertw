@@ -15,7 +15,6 @@ Most of my code lives in private repos because these are live commercial product
 
 - **[JMaker Workshop](https://www.jmaker.com.tw)** — Arduino / ESP32 boards and maker kits store, plus a custom order & inventory system synced with Shopee.
 - **[Blog](https://blog.jmaker.com.tw)** — AI and tech notes.
-- **[news.wizmad.dev](https://news.wizmad.dev)** — Personal AI and tech news site.
 
 ## 🧰 Stack
 
